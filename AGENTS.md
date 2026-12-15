@@ -11,7 +11,7 @@ Calculadora en Python con pruebas en pytest, hecha como trabajo de formación de
 
 ## Comandos
 
-- Instalar: `pip install -r requirements.txt`.
+- Instalar: `pip install -r requisitos/requirements.txt`.
 - Probar todo: `pytest -v` (el CI lo corre en cada PR hacia `main` con Python 3.12).
 - Entregar: `node ~/repos/herramientas/skills/git/entregar.js "tipo: descripción" --probar "pytest -v"`.
 
@@ -30,8 +30,8 @@ Calculadora en Python con pruebas en pytest, hecha como trabajo de formación de
 
 ## Estructura
 
-- `calculadora.py`: funciones `sumar`, `restar`, `multiplicar` y `dividir`.
+- `calculadora/__init__.py`: funciones `sumar`, `restar`, `multiplicar` y `dividir`.
 - `tests/test_calculadora.py`: pruebas de cada operación.
-- `pytest.ini`: agrega la raíz al path y busca las pruebas en `tests/`.
-- `requirements.txt`: dependencias (pytest).
+- `pyproject.toml`: configura pytest para agregar la raíz al path y buscar las pruebas en `tests/`.
+- `requisitos/requirements.txt`: dependencias (pytest).
 - `.github/workflows/pruebas.yml`: CI que instala dependencias y corre `pytest -v`.

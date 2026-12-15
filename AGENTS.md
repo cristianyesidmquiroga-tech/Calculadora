@@ -12,7 +12,7 @@ Calculadora en Python con pruebas en pytest, hecha como trabajo de formación de
 ## Comandos
 
 - Instalar: `pip install -r requirements.txt`.
-- Probar todo: `pytest -v` (el CI lo corre en cada push y PR con Python 3.12).
+- Probar todo: `pytest -v` (el CI lo corre en cada PR hacia `main` con Python 3.12).
 - Entregar: `node ~/repos/herramientas/skills/git/entregar.js "tipo: descripción" --probar "pytest -v"`.
 
 ## Reglas
